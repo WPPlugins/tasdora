@@ -1,0 +1,114 @@
+/* Tasdora: confirmation box and tracking page. Colors come from the theme where possible. */
+
+.tasdora-box {
+	margin: 0 0 2em;
+	padding: 1.25em 1.5em;
+	border: 2px solid #1f7a3a;
+	border-radius: 6px;
+}
+
+.tasdora-box h2 {
+	margin-top: 0;
+}
+
+.tasdora-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.6em;
+	margin: 0;
+}
+
+.tasdora-actions .button,
+.tasdora-actions button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	min-height: 2.75em;
+	margin: 0;
+	padding: 0.6em 1.2em;
+	border: 2px solid currentColor;
+	border-radius: 6px;
+	font-family: inherit;
+	font-size: 1rem;
+	line-height: 1.2;
+	text-decoration: none !important;
+	cursor: pointer;
+}
+
+.tasdora-confirm {
+	background: #1f7a3a !important;
+	border-color: #1f7a3a !important;
+	color: #fff !important;
+	font-weight: 700;
+}
+
+.tasdora-whatsapp {
+	background: #25d366 !important;
+	border-color: #1ebe57 !important;
+	color: #073b1a !important;
+	font-weight: 700;
+}
+
+.tasdora-actions .tasdora-cancel {
+	background: transparent !important;
+	border-color: transparent !important;
+	color: inherit !important;
+	font-weight: 400;
+	text-decoration: underline !important;
+}
+
+.tasdora-tracking {
+	margin: 1.5em 0;
+}
+
+.tasdora-number {
+	font-family: monospace;
+	letter-spacing: 0.05em;
+}
+
+.tasdora-hint {
+	font-size: 0.9em;
+	opacity: 0.8;
+}
+
+.tasdora-track-form label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 0.25em;
+}
+
+.tasdora-track-form input {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 22em;
+	padding: 0.6em 0.75em;
+	border: 1px solid #8c8f94;
+	border-radius: 6px;
+	font-family: inherit;
+	font-size: 1rem;
+}
+
+.tasdora-track-form button {
+	padding: 0.65em 1.4em;
+	border: 0;
+	border-radius: 6px;
+	background: #1f7a3a;
+	color: #fff;
+	font-family: inherit;
+	font-size: 1rem;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.tasdora-track-result {
+	margin-top: 1.5em;
+	padding: 1em 1.25em;
+	border: 1px solid currentColor;
+	border-color: color-mix(in srgb, currentColor 25%, transparent);
+	border-radius: 6px;
+}
+
+.tasdora-ok {
+	font-weight: 700;
+}

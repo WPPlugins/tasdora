@@ -1,0 +1,548 @@
+/* Tasdora admin. */
+
+.tasdora-wrap {
+	--cv-ink: #1d2327;
+	--cv-muted: #646970;
+	--cv-line: #e2e4e7;
+	--cv-card: #fff;
+	--cv-accent: #0b7a5a;
+	--cv-accent-soft: #e7f5ef;
+	--cv-good: #00703c;
+	--cv-bad: #b32d2e;
+	--cv-warn: #8a5a00;
+	--cv-radius: 12px;
+	max-width: 1180px;
+}
+
+/* Header and tabs. */
+.tasdora-header {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	align-items: center;
+	justify-content: space-between;
+	margin: 18px 0 6px;
+}
+
+.tasdora-header h1 {
+	margin: 0;
+	padding: 0;
+	font-size: 26px;
+	font-weight: 700;
+	color: var(--cv-ink);
+}
+
+.tasdora-header p {
+	margin: 4px 0 0;
+	color: var(--cv-muted);
+}
+
+.tasdora-tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin: 14px 0 18px;
+	padding: 4px;
+	background: #f0f0f1;
+	border-radius: 10px;
+	width: fit-content;
+	max-width: 100%;
+}
+
+.tasdora-tab {
+	padding: 7px 14px;
+	border-radius: 8px;
+	color: #3c434a;
+	text-decoration: none;
+	font-weight: 500;
+}
+
+.tasdora-tab:hover,
+.tasdora-tab:focus {
+	color: var(--cv-ink);
+	background: rgba(255, 255, 255, 0.6);
+}
+
+.tasdora-tab.is-active {
+	background: #fff;
+	color: var(--cv-accent);
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+	font-weight: 600;
+}
+
+/* Cards. */
+.tasdora-card {
+	background: var(--cv-card);
+	border: 1px solid var(--cv-line);
+	border-radius: var(--cv-radius);
+	padding: 20px 22px;
+	margin: 0 0 16px;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.tasdora-card h2 {
+	margin: 0 0 10px;
+	font-size: 15px;
+	font-weight: 600;
+	color: var(--cv-ink);
+}
+
+.tasdora-intro {
+	margin-top: 0;
+	color: var(--cv-muted);
+	max-width: 760px;
+}
+
+.tasdora-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 16px;
+	margin-bottom: 16px;
+}
+
+.tasdora-cards .tasdora-card {
+	margin: 0;
+}
+
+.tasdora-grid,
+.tasdora-grid-2,
+.tasdora-grid-3 {
+	display: grid;
+	gap: 16px;
+}
+
+.tasdora-grid {
+	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.tasdora-grid > .tasdora-card {
+	margin: 0 0 16px;
+}
+
+.tasdora-grid-2 {
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.tasdora-grid-3 {
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	margin-top: 12px;
+}
+
+.tasdora-grid-3 p {
+	margin: 0;
+}
+
+/* Stat cards. */
+.tasdora-stat {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	border-top: 4px solid var(--cv-line);
+}
+
+.tasdora-stat.is-good {
+	border-top-color: var(--cv-good);
+}
+
+.tasdora-stat.is-accent {
+	border-top-color: var(--cv-accent);
+}
+
+.tasdora-stat.is-bad {
+	border-top-color: var(--cv-bad);
+}
+
+.tasdora-stat__label {
+	color: var(--cv-muted);
+	font-size: 13px;
+}
+
+.tasdora-stat__value {
+	font-size: 30px;
+	line-height: 1.15;
+	font-weight: 700;
+	color: var(--cv-ink);
+}
+
+.tasdora-stat__note {
+	color: var(--cv-muted);
+	font-size: 12px;
+}
+
+.tasdora-big {
+	margin: 4px 0;
+	font-size: 28px;
+	font-weight: 700;
+	color: var(--cv-accent);
+}
+
+/* Chart. */
+.tasdora-chart {
+	display: flex;
+	align-items: flex-end;
+	gap: 3px;
+	height: 140px;
+	padding: 8px 0;
+	border-bottom: 1px solid var(--cv-line);
+}
+
+.tasdora-bar {
+	position: relative;
+	flex: 1;
+	height: 100%;
+	min-width: 4px;
+}
+
+.tasdora-bar i,
+.tasdora-bar b {
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	border-radius: 3px 3px 0 0;
+}
+
+.tasdora-bar i {
+	background: #c9e7da;
+}
+
+.tasdora-bar b {
+	background: var(--cv-accent);
+}
+
+.tasdora-bar:hover i {
+	background: #a7d6c2;
+}
+
+.tasdora-legend {
+	color: var(--cv-muted);
+	font-size: 12px;
+}
+
+.tasdora-legend span {
+	display: inline-block;
+	width: 10px;
+	height: 10px;
+	margin: 0 4px 0 10px;
+	border-radius: 2px;
+	vertical-align: middle;
+}
+
+.tasdora-legend span:first-child {
+	margin-left: 0;
+}
+
+.tasdora-legend .is-orders {
+	background: #c9e7da;
+}
+
+.tasdora-legend .is-confirmed {
+	background: var(--cv-accent);
+}
+
+.tasdora-checklist {
+	margin: 0;
+	padding-left: 18px;
+	list-style: disc;
+}
+
+.tasdora-checklist li {
+	margin: 6px 0;
+}
+
+/* Form controls. */
+.tasdora-stack {
+	display: grid;
+	gap: 10px;
+	margin: 12px 0;
+}
+
+.tasdora-fields p {
+	margin: 10px 0;
+}
+
+.tasdora-fields label {
+	font-weight: 500;
+	margin-right: 4px;
+}
+
+.tasdora-label {
+	display: block;
+	margin-bottom: 6px;
+	font-weight: 600;
+}
+
+.tasdora-switch {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	cursor: pointer;
+	font-weight: 500;
+}
+
+.tasdora-switch input {
+	position: absolute;
+	opacity: 0;
+	width: 36px;
+	height: 20px;
+	margin: 0;
+	cursor: pointer;
+}
+
+.tasdora-switch__track {
+	position: relative;
+	flex: none;
+	width: 36px;
+	height: 20px;
+	background: #c3c4c7;
+	border-radius: 20px;
+	transition: background 0.15s;
+}
+
+.tasdora-switch__track::after {
+	content: "";
+	position: absolute;
+	top: 2px;
+	left: 2px;
+	width: 16px;
+	height: 16px;
+	background: #fff;
+	border-radius: 50%;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+	transition: transform 0.15s;
+}
+
+.tasdora-switch input:checked + .tasdora-switch__track {
+	background: var(--cv-accent);
+}
+
+.tasdora-switch input:checked + .tasdora-switch__track::after {
+	transform: translateX(16px);
+}
+
+.tasdora-switch input:focus-visible + .tasdora-switch__track {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.tasdora-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 12px 0;
+}
+
+.tasdora-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 5px 12px;
+	border: 1px solid var(--cv-line);
+	border-radius: 20px;
+	background: #f6f7f7;
+	cursor: pointer;
+}
+
+.tasdora-chip:has(input:checked) {
+	border-color: var(--cv-accent);
+	background: var(--cv-accent-soft);
+	color: #064e3b;
+}
+
+.tasdora-chip input {
+	margin: 0;
+}
+
+.tasdora-modes {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 18px;
+	margin-bottom: 4px;
+}
+
+.tasdora-multi {
+	width: 100%;
+	min-height: 150px;
+}
+
+.tasdora-preset {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.tasdora-savebar {
+	position: sticky;
+	bottom: 0;
+	z-index: 5;
+	padding: 12px 0;
+	background: linear-gradient(to top, #f0f0f1 70%, rgba(240, 240, 241, 0));
+}
+
+.tasdora-wrap input[type="number"].small-text {
+	width: 7.5em;
+}
+
+.tasdora-sample {
+	padding: 12px 14px;
+	background: #f6f7f7;
+	border-radius: 8px;
+	overflow-x: auto;
+}
+
+/* Order list and order screen. */
+.tasdora-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	background: #f0f0f1;
+	color: #3c434a;
+	font-size: 12px;
+	line-height: 1.6;
+}
+
+.tasdora-badge.is-new {
+	background: #f0f6fc;
+	color: #0a4b78;
+}
+
+.tasdora-badge.is-good {
+	background: #edfaef;
+	color: #00592a;
+}
+
+.tasdora-badge.is-warn {
+	background: #fcf9e8;
+	color: #6e5600;
+}
+
+.tasdora-badge.is-risky {
+	background: #fcf0f1;
+	color: #8a2424;
+	font-weight: 600;
+}
+
+.tasdora-risk {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	margin-bottom: 4px;
+	padding: 1px 9px 1px 2px;
+	border-radius: 12px;
+	font-size: 12px;
+	line-height: 1.6;
+	font-weight: 600;
+}
+
+.tasdora-risk b {
+	min-width: 22px;
+	padding: 0 4px;
+	border-radius: 10px;
+	color: #fff;
+	text-align: center;
+}
+
+.tasdora-risk.is-low {
+	background: #edfaef;
+	color: #00592a;
+}
+
+.tasdora-risk.is-low b {
+	background: #00703c;
+}
+
+.tasdora-risk.is-medium {
+	background: #fcf9e8;
+	color: #6e5600;
+}
+
+.tasdora-risk.is-medium b {
+	background: #b88700;
+}
+
+.tasdora-risk.is-high {
+	background: #fcf0f1;
+	color: #8a2424;
+}
+
+.tasdora-risk.is-high b {
+	background: #b32d2e;
+}
+
+.tasdora-reasons {
+	margin: 6px 0 0;
+	padding: 0;
+	list-style: none;
+	font-size: 12px;
+}
+
+.tasdora-reasons li {
+	display: flex;
+	gap: 6px;
+	margin: 3px 0;
+}
+
+.tasdora-reasons span {
+	flex: none;
+	min-width: 30px;
+	font-weight: 600;
+}
+
+.tasdora-reasons .is-bad span {
+	color: var(--cv-bad, #b32d2e);
+}
+
+.tasdora-reasons .is-good span {
+	color: var(--cv-good, #00703c);
+}
+
+.tasdora-section {
+	margin-top: 12px;
+	padding-top: 10px;
+	border-top: 1px solid #f0f0f1;
+}
+
+.tasdora-wa,
+.tasdora-wa-button {
+	color: #0a7a35 !important;
+	font-weight: 600;
+}
+
+.tasdora-phone {
+	display: block;
+	margin-top: 4px;
+	color: #646970;
+}
+
+.tasdora-wait {
+	color: #8a5a00;
+}
+
+.tasdora-done {
+	color: #00703c;
+	font-weight: 600;
+}
+
+.tasdora-block-link {
+	color: #b32d2e;
+}
+
+.column-tasdora {
+	width: 14em;
+}
+
+@media (max-width: 782px) {
+	.tasdora-tabs {
+		width: auto;
+	}
+
+	.tasdora-card {
+		padding: 16px;
+	}
+
+	.tasdora-stat__value {
+		font-size: 24px;
+	}
+}
